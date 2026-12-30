@@ -14,6 +14,8 @@ I had joined the virtual world [Second Life](https://secondlife.com/) in late 20
 
 On the web, it used PHP and MySQL in a fairly standard website and database configuration, but in Second Life, it used a language called LSL - [Linden Scripting Language](https://wiki.secondlife.com/wiki/LSL_Tutorial) - to serve as an API to the virtual world. This allowed people to deposit virtual money, called Linden dollars (or L$), and for content creators to upload information about their creations to my website. It was the equivalent of a virtual Amazon where thousands of sellers started selling their good through the website I created, which I called SLBoutique.
 
+## Selling NVIDIA Video Cards for Virtual Currency
+
 I decided to take it a step further. Through my job, I had a sales contact at computer hardware provider Tiger Direct. I set up a pipeline so that people could buy and ship real-life computer hardware, including NVIDIA video cards, monitors, and iPods for Linden dollars. I thought it would be an interesting experiment, to ask some questions, many years before cryptocurrency:
 
 * What is money, really?
