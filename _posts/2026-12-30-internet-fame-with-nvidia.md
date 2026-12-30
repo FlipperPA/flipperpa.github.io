@@ -2,7 +2,7 @@
 title: "My 15 Minutes of Internet Fame with NVIDIA"
 layout: post
 date: 2026-12-30 08:06:11
-tags: ["AI", "Virtual Reality", ]
+tags: ["AI", "Virtual Reality"]
 description: "Twenty years ago, I became the first person to regularly sell real-world items for video game currency. I had no idea it would go viral."
 ---
 
