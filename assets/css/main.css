@@ -109,6 +109,19 @@ img { max-width: 100%; height: auto; }
 .search-results a, .site-header .search-results a { display: block; color: var(--link); border: 0; opacity: 1; }
 .search-results .post-meta, .search-results .no-results { color: var(--muted); font-size: .8rem; }
 
+/* On narrow screens the nav wraps, so anchor the results to the full header width */
+@media (max-width: 600px) {
+  .site-header { position: relative; }
+  .site-search { position: static; }
+  .search-results {
+    left: 1.25rem;
+    right: 1.25rem;
+    top: calc(100% + .25rem);
+    width: auto;
+    max-width: none;
+  }
+}
+
 main { padding: 2rem 0 3rem; min-height: 60vh; }
 
 /* Footer */
